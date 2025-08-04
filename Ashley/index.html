@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./index.css">
+  <title>Ashley</title>
+</head>
+
+<body>
+  <div class="tb-chck">
+  <div class="design-class">
+    <div class="Design">
+      <h1>Designing a Better World Today</h1>
+      <h4>Welcome to our world of endless imagination and boundless creativity. Together lets embark on a remarkable
+        journey where dreams become tengible realities</h4>
+
+    </div>
+    <div class="button-design">
+      <div class="do">
+
+        <button>What We Do ----></button>
+      </div>
+
+      <div class="view">
+        <button>View Works ---></button>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- Hero Section (1st Page) -->
+  <section class="hero" id="home">
+
+    <div class="scroll-button" onclick="scrollToNext()">
+      <span class="circle-text">SCROLLING<br>DOWN</span>
+      <div class="arrow">&#8595;</div>
+    </div>
+    <div class="wireframe-cube-wrapper">
+      <div class="wireframe-cube">
+        <div class="face front"></div>
+        <div class="face back"></div>
+        <div class="face right"></div>
+        <div class="face left"></div>
+        <div class="face top"></div>
+        <div class="face bottom"></div>
+      </div>
+    </div>
+
+  </section>
+  <!-- Vertical Progress Bar -->  
+  <div class="progress-bar">
+
+  </div>
+</div>
+
+  <!-- JavaScript for Scroll -->
+  <script>
+
+
+    function scrollToNext() {
+      const section = document.getElementById("section2");
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+
+    window.addEventListener('scroll', () => {
+      const bar = document.querySelector('.progress-bar');
+      const scrollTop = window.scrollY;
+      const docHeight = document.body.scrollHeight - window.innerHeight;
+      const scrollPercent = scrollTop / docHeight;
+
+      bar.style.height = `${scrollPercent * 100}vh`;
+    });
+  </script>
+  <script>
+    const sections = ['home', 'section2', 'footer'];
+    let currentIndex = 0;
+
+    function scrollToNext() {
+      currentIndex++;
+      if (currentIndex >= sections.length) currentIndex = 0;
+
+      const target = document.getElementById(sections[currentIndex]);
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    window.addEventListener('scroll', () => {
+      const bar = document.querySelector('.progress-bar');
+      const scrollTop = window.scrollY;
+      const docHeight = document.body.scrollHeight - window.innerHeight;
+      const scrollPercent = scrollTop / docHeight;
+      bar.style.height = `${scrollPercent * 100}vh`;
+    });
+  </script>
+
+
+
+
+  <div class="discover">
+    <div class="discover-a">
+      <h1>Discover
+        Our Studio</h1>
+
+      <h4>
+        At our design studio, we are a collective of talented individuals ignited by our unwavering passion for
+        transforming ideas into reality. With a harmonious blend of diverse backgrounds and a vast array of skill sets,
+        we join forces to create compelling solutions for our esteemed clients.</h4><br><br><br>
+      <h4>
+        Collaboration is at the heart of what we do. Our team thrives on the synergy that arises when unique
+        perspectives converge, fostering an environment of boundless creativity. By harnessing our collective expertise,
+        we produce extraordinary results that consistently surpass expectations.
+
+      </h4>
+      <div class="test-1">
+        <div class="test-img">
+          <img src="./2.jpg" alt="">
+        </div>
+        <div class="test-text">
+          <h4><span>Passionately Creating </span>Design</h4>
+          <h4>Wonders:<span>Unleashing </span>Boundless</h4>
+          <h4>Creativity</h4>
+        </div>
+      </div>
+    </div>
+    <div class="image-r">
+      <div class="right-img">
+        <img src="./1.jpg" alt="">
+      </div>
+    </div>
+
+  </div>
+
+
+  <div class="unique">
+    <div class="uqn-brand">
+      <p>Professional Focused on helping Your brand</p>
+    </div>
+
+    <div class="unique-start">
+      <div class="uqs-img">
+        <img src="../3.jpg" alt="" height="70px" width="200px">
+      </div>
+      <div class="chckk">
+        <div class="uqs-text">
+          <h1>Unique Ideas For Your Business</h1>
+
+        </div>
+
+        <div class="uqs-btn">
+          <button>What we do ---></button>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- <div class="table">
+      <div class="table-info">
+        <div>Branding and Identity Design</div>
+        <div>Website Design and Development</div>
+        <div>Advertising and marketing compagins</div>
+        <div>Creative Consulting and Development</div>
+
+      </div>
+
+    </div> -->
+
+
+    
+
+
+<div class="table">
+  <div class="table-info">
+    <div class="table-col">
+      <div class="main-title">Branding and Identity Design</div><br>
+      <div class="hidden-text">Our created agency is a team of professionals focused on helping you </div>
+    </div>
+    <div class="table-col">
+      <div class="main-title">Website Design and Development</div><br>
+      <div class="hidden-text">Our created agency is a team of professionals focused on helping you </div>
+
+    </div>
+    <div class="table-col">
+      <div class="main-title">Advertising and Marketing Campaigns</div><br>
+      <div class="hidden-text">Our created agency is a team of professionals focused on helping you </div>
+
+    </div>
+    <div class="table-col">
+      <div class="main-title">Creative Consulting and Development</div><br>
+      <div class="hidden-text">Our created agency is a team of professionals focused on helping you </div>
+
+    </div>
+  </div>
+  <div class="highlight-line"></div>
+</div>
+
+
+
+  </div>
+
+
+  <div class="team">
+    <div class="team-a">
+
+      <h1>Meet Our Team</h1>
+      <p>We are talented individuals who are passionate about bringing ideas to life. With a diverse range of
+        backgrounds and skill sets, we collaborate to produce effective solutions for our clients.</p>
+
+      <p>Together, our creative team is committed to delivering impactful work that exceeds expectations.</p>
+
+      <button>Read More</button>
+      <h2>We Delivering Exceptional Results</h2>
+    </div>
+
+    <div class="team-img">
+      <div class="team-s">
+        <div>
+          <img src="./1 (1).jpg" alt="" height="250px" width="200px">
+        </div>
+        <div>
+          <img src="./2.jpg" alt="" height="250px" width="200px">
+        </div>
+      </div>
+      <div class="team-sa">
+        <div>
+          <img src="./3 (1).jpg" alt="" height="250px" width="200px">
+        </div>
+        <div>
+          <img src="./4.jpg" alt="" height="250px" width="200px">
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <div class="customer-reviews">
+    <div class="reviews">
+      <p>Customer Reviews are double valuable source</p>
+      <p>of information for both business and consumers.</p>
+    </div>
+
+
+    <br>
+    <div class="WTS">
+      <h1>Customer Voices :</h1>
+      <h1>Here What They Say !</h1>
+    </div>
+
+
+    <div class="wave-container">
+      <img src="./1 (1).jpg" alt="1" class="circle up">
+      <img src="./2.jpg" alt="2" class="circle down">
+      <img src="./3 (1).jpg" alt="3" class="circle up">
+      <img src="./4.jpg" alt="4" class="circle down">
+      <img src="./1 (1).jpg" alt="1" class="circle up">
+      <img src="./2.jpg" alt="2" class="circle down">
+      <img src="./3 (1).jpg" alt="3" class="circle up">
+      <img src="./4.jpg" alt="4" class="circle down">
+    </div>
+
+
+
+    <div class="WTS-detail">
+      <h2>
+        Sarah Newman
+      </h2><br>
+      <p>Envato Market</p><br>
+
+      <h3>The Creative Agency Stand out with their exceptional talent and expertise. Their ability to think outside the
+        box and bring unique ideas to life is truly impressive. With the meticulous attention to detail , they
+        consistently deliver visually stunning and impactful work</h3>
+    </div>
+
+
+    <div class="tape-container">
+      <div class="tape-text">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+        <img src="./1.svg" alt="" srcset="">
+        <img src="./2.svg" alt="">
+      </div>
+    </div>
+
+
+
+  </div>
+
+
+  <div class="publications">
+
+    <div class="popular-pub">
+      <h1>Popular Publications :</h1>
+      <h3>View all </h3>
+    </div>
+    <div class="card">
+
+
+      <div class="card-1">
+        <div class="card-1p">
+          <img src="./1 (2).jpg" alt="">
+        </div>
+
+        <div class="text-c">
+          <p style="color: orange;">TECHNOLOGY<span style="padding-left: 15px; color: black;">May 24 2023</span> </p>
+          <br>
+          <h1>How to become a graphic designer in 10 simple steps</h1><br>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque eligendi voluptates, suscipit, sint eveniet
+            sequi porro blanditiis laudantium aliquid doloribus magnam sit nesciunt, consectetur commodi ex rem autem
+            iste aut?
+          </p><br>
+          <h4>Read More</h4>
+        </div>
+      </div>
+
+      <div class="card-2">
+        <div class="card-1p">
+          <img src="./2 (1).jpg" alt="">
+        </div>
+        <div class="text-c">
+          <p style="color: orange;">TECHNOLOGY <span style="padding-left: 15px; color: black;">May 24 2023</span></p>
+          <br>
+          <h1>16 Best Graphic Design Online and Offline Courses</h1><br>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque eligendi voluptates, suscipit, sint eveniet
+            sequi porro blanditiis laudantium aliquid doloribus magnam sit nesciunt, consectetur commodi ex rem autem
+            iste aut?
+          </p><br>
+          <h4>Read More</h4>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-m">
+    <div class="footer-z">
+      <div class="footer-a">
+        <h1>ASHLEY</h1><br><br>
+        <p>Subscribe Our Newsletter:</p><br><br>
+        <button>Enter Our Email</button><br>
+      </div>
+      <div class="footer-b">
+        <h2 style="color: orange;">HOME</h2><br>
+        <h2>PORTFOLIO</h2><br>
+        <h2>SERVICES</h2><br>
+        <h2>CONTACT</h2><br>
+        <h2>BLOG</h2><br>
+
+      </div>
+      <div class="footer-c">
+        <h4>Privacy Policy</h4><br>
+        <h4>Terms & Conditions</h4><br>
+        <h4>Cookie policy</h4><br>
+        <h4>Careers</h4><br>
+      </div>
+
+    </div>
+
+    <div class="footer-d">
+
+      <div class="footer-da">
+        <img src="./fb.png" alt="">
+        <img src="./twitter.png" alt="">
+        <img src="./yt.png" alt="">
+        <img src="./insta.jpg" alt="">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <p>@Copyright 2023-Mill All Rights reserved</p>
+
+      </div>
+
+      <div class="footer-db">
+        <h1>Canada</h1><br>
+        <p>71 South Loss Carneros </p><br>
+        <p> Road, California</p><br>
+        <p>+51178923466</p><br>
+      </div>
+      <div class="footer-dc">
+        <h1>Germany</h1><br>
+        <p>Leehove 40, 2678 MC</p><br>
+        <p>De Lier Neitherlands</p><br>
+        <p>+31176534589</p><br>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+  </div>
+
+<script>
+  const cols = document.querySelectorAll('.table-col');
+  const highlight = document.querySelector('.highlight-line');
+
+  cols.forEach(col => {
+    col.addEventListener('mouseenter', () => {
+      const rect = col.getBoundingClientRect();
+      const parentRect = col.parentElement.getBoundingClientRect();
+      highlight.style.width = rect.width + 'px';
+      highlight.style.left = (rect.left - parentRect.left) + 'px';
+    });
+
+    col.addEventListener('mouseleave', () => {
+      highlight.style.width = '0';
+    });
+  });
+</script>
+
+
+
+
+
+</body>
+
+</html>
